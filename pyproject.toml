@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "monte-carlo-futures"
+version = "0.1.0"
+description = "Simulate 100,000 futures of a stock and check whether the odds were right"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Jack LaClair" }]
+dependencies = ["numpy", "pandas", "scipy", "matplotlib"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+monte-carlo-futures = "mcfutures.cli:main"
+
+[tool.setuptools]
+packages = ["mcfutures"]
